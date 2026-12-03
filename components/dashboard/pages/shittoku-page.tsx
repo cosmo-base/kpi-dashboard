@@ -62,17 +62,17 @@ export function ShittokuPage() {
           const dateStr = String(row[1] || "").trim();
           const nameStr = String(row[2] || "").trim();
           const formatStr = String(row[4] || "未分類").trim();
-          const participantsStr = String(row[21] || "").trim();
+          const participantsStr = String(row[22] || "").trim();
 
           // 開催日が空、または参加者数が空（未開催）の行は除外
           if (!dateStr || participantsStr === "") return;
 
           const participants = parseInt(participantsStr, 10) || 0;
-          const s5 = parseInt(row[22], 10) || 0;
-          const s4 = parseInt(row[23], 10) || 0;
-          const s3 = parseInt(row[24], 10) || 0;
-          const s2 = parseInt(row[25], 10) || 0;
-          const s1 = parseInt(row[26], 10) || 0;
+          const s5 = parseInt(row[23], 10) || 0;
+          const s4 = parseInt(row[24], 10) || 0;
+          const s3 = parseInt(row[25], 10) || 0;
+          const s2 = parseInt(row[26], 10) || 0;
+          const s1 = parseInt(row[27], 10) || 0;
 
           const satTotalResponses = s5 + s4 + s3 + s2 + s1;
           const satSum = s5 * 5 + s4 * 4 + s3 * 3 + s2 * 2 + s1 * 1;
